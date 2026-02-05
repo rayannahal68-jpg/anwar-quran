@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أنوار القرآن | الموقع الرسمي</title>
+  <meta name="description" content="موقع أنوار القرآن – محتوى قرآني ودعوي احترافي بإشراف ريان النحال" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#0b6b4f;
+      --secondary:#0e8f6a;
+      --dark:#0b2e24;
+      --light:#f5fdf9;
+      --gold:#c9a24d;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Cairo',sans-serif;
+      background:var(--light);
+      color:#0a1f1a;
+      line-height:1.9;
+    }
+    header{
+      background:linear-gradient(135deg,var(--dark),var(--primary));
+      color:#fff;
+      padding:80px 20px 60px;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+    }
+    header::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:url('https://www.transparenttextures.com/patterns/islamic-pattern.png');
+      opacity:.08;
+    }
+    nav{
+      position:absolute;
+      top:20px;
+      right:20px;
+      left:20px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      z-index:2;
+    }
+    nav .logo{
+      font-weight:900;
+      font-size:22px;
+      letter-spacing:1px;
+    }
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      margin:0 10px;
+      font-weight:600;
+      opacity:.9;
+    }
+    nav a:hover{opacity:1;text-decoration:underline}
+    .hero{
+      max-width:900px;
+      margin:auto;
+      position:relative;
+      z-index:1;
+    }
+    .hero h1{
+      font-size:44px;
+      margin:20px 0 10px;
+      font-weight:900;
+    }
+    .hero p{
+      font-size:18px;
+      margin-bottom:30px;
+      opacity:.95;
+    }
+    .cta{
+      display:inline-block;
+      background:var(--gold);
+      color:#1a1205;
+      padding:14px 28px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    .cta:hover{transform:translateY(-2px)}
+
+    section{
+      padding:70px 20px;
+    }
+    .container{max-width:1100px;margin:auto}
+
+    .about{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:40px;
+      align-items:center;
+    }
+    .card{
+      background:#fff;
+      border-radius:20px;
+      padding:35px;
+      box-shadow:0 10px 30px rgba(0,0,0,.06);
+    }
+    .card h3{
+      margin-top:0;
+      color:var(--primary);
+      font-size:24px;
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:25px;
+    }
+    .feature{
+      background:#fff;
+      border-radius:18px;
+      padding:30px;
+      text-align:center;
+      box-shadow:0 10px 25px rgba(0,0,0,.05);
+    }
+    .feature h4{margin:15px 0 10px;color:var(--secondary)}
+
+    .quote{
+      background:linear-gradient(135deg,#eefaf5,#ffffff);
+      border-right:6px solid var(--primary);
+      padding:30px;
+      border-radius:14px;
+      font-size:20px;
+      margin:40px 0;
+    }
+
+    footer{
+      background:#041d17;
+      color:#cdeee3;
+      padding:40px 20px;
+      text-align:center;
+    }
+    footer strong{color:#fff}
+    footer a{color:#9be3cc;text-decoration:none}
+
+    @media(max-width:600px){
+      .hero h1{font-size:32px}
+    }
+/* تأثير الدخول */
+body {
+  animation: fadeIn 0.8s ease;
+}
+
+/* تأثير الخروج */
+.fade-out {
+  animation: fadeOut 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+}
+/* Loading Screen */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #f5fdf9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.loader-content {
+  text-align: center;
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+.loader-content h1 {
+  color: #0b6b4f;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.loader-content p {
+  color: #555;
+  font-size: 18px;
+}
+
+/* نبض هادئ */
+@keyframes pulse {
+  0% { opacity: .5; }
+  50% { opacity: 1; }
+  100% { opacity: .5; }
+}
+
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">أنوار القرآن</div>
+    <div>
+      <a href="index.html">الرئيسية</a>
+      <a href="quran.html">القرآن الكريم</a>
+      <a href="#">الدروس</a>
+      <a href="#">من نحن</a>
+      <a href="#">تواصل</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>أنوارُ القرآن</h1>
+    <p>
+      منصة قرآنية ودعوية تهدف إلى إحياء القلوب بنور كلام الله،
+      وتقديم محتوى إسلامي موثوق بأسلوب عصري مؤثر.
+    </p>
+    <a class="cta" href="https://www.youtube.com/@Rayannahal-uq5zv" target="_blank">زيارة قناة اليوتيوب</a>
+  </div>
+</header>
+
+<section>
+  <div class="container about">
+    <div class="card">
+      <h3>رسالة الموقع</h3>
+      <p>
+        نسعى في <strong>أنوار القرآن</strong> إلى نشر القرآن الكريم والسنة الصحيحة،
+        وتقديم محتوى دعوي راقٍ يربط المسلم بربه، ويقوّي إيمانه،
+        بأسلوب بصري وصوتي احترافي يليق بعظمة الرسالة.
+      </p>
+    </div>
+    <div class="card">
+      <h3>إشراف وتقديم</h3>
+      <p>
+        إعداد وتقديم: <strong>ريان النحال</strong><br />
+        صاحب قناة <strong>أنوار القرآن</strong> على يوتيوب،
+        المهتم بصناعة المحتوى الديني الاحترافي،
+        بأسلوب مؤثر يجمع بين الدقة والجمال.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="features">
+      <div class="feature">
+        <h4>📖 القرآن الكريم</h4>
+        <p>تلاوة، تدبر، وتفسير مبسط يعين على الفهم والعمل.</p>
+      </div>
+      <div class="feature">
+        <h4>🎥 دروس مرئية</h4>
+        <p>مقاطع مؤثرة وقصص إيمانية بأسلوب سينمائي هادئ.</p>
+      </div>
+      <div class="feature">
+        <h4>🕋 تذكير يومي</h4>
+        <p>آيات وأحاديث مختارة تبعث الطمأنينة في القلب.</p>
+      </div>
+      <div class="feature">
+        <h4>🛡️ منهج موثوق</h4>
+        <p>اعتماد القرآن والسنة بفهم سلف الأمة دون تعصب.</p>
+      </div>
+    </div>
+
+    <div class="quote">
+      ﴿ كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِّيَدَّبَّرُوا آيَاتِهِ وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ ﴾
+      <br />
+      <small>— سورة ص، الآية 29</small>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>
+    جميع الحقوق محفوظة © <strong>أنوار القرآن</strong><br />
+    بإشراف ريان النحال
+  </p>
+</footer>
+<script>
+  document.querySelectorAll("a[href]").forEach(link => {
+    link.addEventListener("click", function (e) {
+      const url = this.getAttribute("href");
+
+      if (url.startsWith("#") || url.startsWith("http")) return;
+
+      e.preventDefault();
+      document.body.classList.add("fade-out");
+
+      setTimeout(() => {
+        window.location.href = url;
+      }, 400);
+    });
+  });
+</script>
+<script>
+  window.addEventListener("load", () => {
+    const loader = document.getElementById("loader");
+    loader.style.opacity = "0";
+    loader.style.transition = "opacity .6s ease";
+
+    setTimeout(() => {
+      loader.style.display = "none";
+    }, 600);
+  });
+</script>
+
+</body>
+
+<!-- Loading -->
+<div id="loader">
+  <div class="loader-content">
+    <h1>أنوار القرآن</h1>
+    <p>﴿ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا ﴾</p>
+  </div>
+</div>
+</html>

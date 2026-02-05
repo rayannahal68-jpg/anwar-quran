@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>القرآن الكريم | أنوار القرآن</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'Cairo',sans-serif;background:#f5fdf9;margin:0;color:#0a1f1a;line-height:1.8;}
+    header, nav, footer{background:linear-gradient(135deg,#0b2e24,#0b6b4f);color:#fff;text-align:center;}
+    nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:600;}
+    nav a:hover{text-decoration:underline;}
+    .container{max-width:1100px;margin:auto;padding:20px;}
+    .surah{background:#fff;padding:25px;margin-bottom:20px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,.05);}
+    .surah h2{color:#0b6b4f;margin-bottom:10px;}
+/* تأثير الدخول */
+body {
+  animation: fadeIn 0.8s ease;
+}
+
+/* تأثير الخروج */
+.fade-out {
+  animation: fadeOut 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+}
+/* Loading Screen */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #f5fdf9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.loader-content {
+  text-align: center;
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+.loader-content h1 {
+  color: #0b6b4f;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.loader-content p {
+  color: #555;
+  font-size: 18px;
+}
+
+/* نبض هادئ */
+@keyframes pulse {
+  0% { opacity: .5; }
+  50% { opacity: 1; }
+  100% { opacity: .5; }
+}
+
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="quran.html">القرآن الكريم</a>
+    <a href="#">الدروس</a>
+    <a href="#">من نحن</a>
+    <a href="#">تواصل</a>
+  </nav>
+  <h1>القرآن الكريم</h1>
+</header>
+
+<div class="container">
+  <div class="surah">
+  <h2>سورة الفاتحة</h2>
+
+  <p>
+    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝
+    الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝
+    الرَّحْمَٰنِ الرَّحِيمِ ۝
+    مَالِكِ يَوْمِ الدِّينِ ۝
+    إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝
+    اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝
+    صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ۝
+  </p>
+
+ <details style="margin-top:15px;">
+    <summary style="cursor:pointer;font-weight:700;color:#0b6b4f;">
+      📖 عرض تفسير سورة الفاتحة 
+    </summary> 
+
+  <p>
+    سورة الفاتحة هي أعظم سور القرآن الكريم، سُمّيت بذلك لأنها تُفتتح بها الصلاة والقرآن.
+    تبدأ بحمد الله تعالى والثناء عليه بصفات الكمال والرحمة، ثم الإقرار بعبادته وحده
+    والاستعانة به دون سواه، وتنتهي بالدعاء بالهداية إلى الصراط المستقيم،
+    طريق الذين أنعم الله عليهم من النبيين والصديقين والشهداء والصالحين.
+  </p>
+</div>
+
+
+  <div class="surah">
+  <h2>سورة الإخلاص</h2>
+
+  <p>
+    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝  
+    قُلْ هُوَ اللَّهُ أَحَدٌ ۝  
+    اللَّهُ الصَّمَدُ ۝  
+    لَمْ يَلِدْ وَلَمْ يُولَدْ ۝  
+    وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ۝
+  </p>
+
+  <details style="margin-top:15px;">
+    <summary style="cursor:pointer;font-weight:700;color:#0b6b4f;">
+      📖 عرض تفسير سورة الإخلاص
+    </summary>
+
+    <p style="margin-top:15px;">
+      سورة الإخلاص سورة عظيمة تُبيّن توحيد الله الخالص،  
+      فهي تُثبت أن الله واحدٌ في ذاته، كاملٌ في صفاته،
+      غنيٌّ عن كل خلقه، لا والد له ولا ولد،
+      ولا يشبهه شيء من مخلوقاته.
+      وقد أخبر النبي ﷺ أن هذه السورة تعدل ثلث القرآن
+      لما اشتملت عليه من توحيد خالص لله عز وجل.
+    </p>
+  </details>
+</div>
+
+
+<footer>
+  جميع الحقوق محفوظة © أنوار القرآن | بإشراف ريان النحال
+</footer>
+<script>
+  document.querySelectorAll("a[href]").forEach(link => {
+    link.addEventListener("click", function (e) {
+      const url = this.getAttribute("href");
+
+      if (url.startsWith("#") || url.startsWith("http")) return;
+
+      e.preventDefault();
+      document.body.classList.add("fade-out");
+
+      setTimeout(() => {
+        window.location.href = url;
+      }, 400);
+    });
+  });
+</script>
+<script>
+  window.addEventListener("load", () => {
+    const loader = document.getElementById("loader");
+    loader.style.opacity = "0";
+    loader.style.transition = "opacity .6s ease";
+
+    setTimeout(() => {
+      loader.style.display = "none";
+    }, 600);
+  });
+</script>
+
+</body>
+
+
+<!-- Loading -->
+<div id="loader">
+  <div class="loader-content">
+    <h1>أنوار القرآن</h1>
+    <p>﴿ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا ﴾</p>
+  </div>
+</div> 
+</html>
